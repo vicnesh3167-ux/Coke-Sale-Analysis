@@ -1,12 +1,12 @@
 # Coke-Sale-Analysis
 
-## 📌 Project Overview
+## Project Overview
 
 This project focuses on analyzing Coca-Cola sales data across major retailers in the United States using Microsoft Excel. The objective is to evaluate sales performance, profitability, regional distribution, and monthly sales trends to generate meaningful business insights.
 
 The project transforms raw sales data into an interactive Excel dashboard that helps identify high-performing retailers, profitable markets, seasonal sales patterns, and opportunities for business improvement.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Analyze total sales and units sold across different retailers.
 - Compare sales performance across geographical regions.
@@ -15,7 +15,7 @@ The project transforms raw sales data into an interactive Excel dashboard that h
 - Identify monthly sales trends and seasonal patterns.
 - Develop actionable business recommendations to improve sales and profitability.
 
-## 📂 Project Implementation
+## Project Implementation
 
 ### 1. Data Preparation & Cleaning
 - Imported and reviewed the multi-sheet Excel dataset.
@@ -51,7 +51,7 @@ Developed an Excel dashboard using charts, KPI indicators, and summarized sales 
 - PivotTable-based summaries for retailer, regional, and monthly analysis.
 - Interactive exploration through Excel filtering and slicers where configured.
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 - **Microsoft Excel**
 - Excel Formulas: SUM, SUMIF, SUMPRODUCT, IFERROR, TRIM, TEXT
@@ -61,7 +61,7 @@ Developed an Excel dashboard using charts, KPI indicators, and summarized sales 
 - Data Visualization
 - Business Intelligence and Exploratory Data Analysis (EDA)
 
-## 📊 Key Performance Indicators (KPIs)
+## Key Performance Indicators (KPIs)
 
 | KPI | Description |
 |---|---|
@@ -70,7 +70,7 @@ Developed an Excel dashboard using charts, KPI indicators, and summarized sales 
 | Operating Profit | Profit generated after operating expenses |
 | Operating Margin | Operating profit as a percentage of sales |
 
-## 💡 Business Insights & Recommendations
+## Business Insights & Recommendations
 
 The analysis framework helps management:
 
@@ -81,7 +81,7 @@ The analysis framework helps management:
 - Monitor operating margins to improve profitability.
 - Optimize inventory planning and promotional strategies.
 
-## 📈 Expected Business Outcomes
+## Expected Business Outcomes
 
 - Better visibility into retailer and regional sales performance.
 - Improved understanding of revenue and profitability drivers.
@@ -89,6 +89,6 @@ The analysis framework helps management:
 - More effective sales and inventory planning.
 - Data-driven decision-making through interactive reporting.
 
-## 🏁 Conclusion
+## Conclusion
 
 This project demonstrates the application of Microsoft Excel for sales analytics, profitability analysis, and business intelligence. By combining data cleaning, formula-based calculations, PivotTables, and visual dashboards, the project converts raw sales information into meaningful insights that can support strategic retail and sales decisions.
